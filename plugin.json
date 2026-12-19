@@ -1,0 +1,24 @@
+{
+  "name": "master-seo",
+  "version": "1.0.0",
+  "description": "6/6 SEO & GEO auditor + auto-optimizer for Google PageSpeed 100/100 (CWV, A11y, Schema, llms.txt) | Kiểm tra & tự động tối ưu SEO, GEO chuẩn 6/6 đạt Google PageSpeed 100/100 Full",
+  "author": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "geo",
+    "pagespeed",
+    "core-web-vitals",
+    "lighthouse",
+    "accessibility",
+    "wcag",
+    "json-ld",
+    "schema-org",
+    "llms-txt",
+    "zero-dependency"
+  ],
+  "icon": "assets/icon.svg",
+  "skills": [
+    "skills/master-seo/SKILL.md"
+  ]
+}

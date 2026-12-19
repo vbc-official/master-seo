@@ -1,0 +1,79 @@
+{
+  "site_name": "Example VN Cloud Platform",
+  "site_url": "https://example.vn",
+  "canonical_url": "https://example.vn/enterprise-cloud-platform/",
+  "lang": "vi",
+  "locale": "vi_VN",
+  "title": "Example VN Cloud Platform - 100/100 PageSpeed & AI Search Ready",
+  "description": "Enterprise cloud infrastructure and automation platform in Vietnam engineered for sub-second Core Web Vitals, WCAG 2.2 AA accessibility, and AI search citation.",
+  "author_name": "Example VN Engineering Team",
+  "author_url": "https://example.vn/about/engineering-team/",
+  "contact_email": "contact@example.vn",
+  "organization_logo": "https://example.vn/assets/logo.svg",
+  "og_image": "https://example.vn/assets/og-enterprise-cloud.webp",
+  "hero_image": "https://example.vn/assets/hero-enterprise-cloud.avif",
+  "hero_image_alt": "Example VN Enterprise Cloud Platform architecture dashboard",
+  "hero_image_width": 1200,
+  "hero_image_height": 630,
+  "published_date": "2026-01-15T08:00:00+07:00",
+  "modified_date": "2026-04-10T09:30:00+07:00",
+  "tldr_summary": "Example VN Cloud Platform delivers zero-downtime cloud orchestration for Vietnamese enterprises with 99.99% uptime SLA, sub-1.2s LCP performance, full Schema.org JSON-LD entity graphs, and structured llms.txt documentation for AI search engines.",
+  "key_facts": [
+    "LCP target under 1.2s using AVIF hero media and inline critical CSS under 14KB.",
+    "Zero layout shift (CLS 0.00) with explicit width and height attributes on all media.",
+    "WCAG 2.2 AA compliant navigation with skip-link, semantic landmarks, and 7:1 text contrast.",
+    "Complete Schema.org @graph covering Organization, WebSite, WebPage, BreadcrumbList, and FAQPage."
+  ],
+  "breadcrumbs": [
+    {
+      "name": "Home",
+      "url": "https://example.vn/"
+    },
+    {
+      "name": "Solutions",
+      "url": "https://example.vn/solutions/"
+    },
+    {
+      "name": "Enterprise Cloud Platform",
+      "url": "https://example.vn/enterprise-cloud-platform/"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How does Example VN achieve Google PageSpeed 100/100 on mobile and desktop?",
+      "answer": "Example VN inlines critical CSS under 14KB, defers non-critical JavaScript, serves AVIF and WebP images with explicit dimensions and fetchpriority=high on the LCP hero, and enables Brotli and immutable caching headers."
+    },
+    {
+      "question": "How is Example VN optimized for GEO and AI search engines?",
+      "answer": "Every key page includes an Answer-First TL;DR block, verifiable structured facts, complete Schema.org JSON-LD @graph entities, and machine-readable llms.txt and llms-full.txt endpoints with AI crawler access enabled in robots.txt."
+    },
+    {
+      "question": "What security headers are enforced for Best Practices 100/100?",
+      "answer": "Responses enforce HTTPS with HSTS preload, Content-Security-Policy, X-Content-Type-Options nosniff, X-Frame-Options DENY, Referrer-Policy strict-origin-when-cross-origin, and Permissions-Policy."
+    }
+  ],
+  "pages": [
+    {
+      "path": "/",
+      "title": "Example VN Cloud Platform Home",
+      "summary": "Overview of enterprise cloud orchestration, pricing tiers, and SLA guarantees.",
+      "priority": "1.0",
+      "changefreq": "weekly"
+    },
+    {
+      "path": "/enterprise-cloud-platform/",
+      "title": "Enterprise Cloud Platform Architecture",
+      "summary": "Detailed architecture, Core Web Vitals benchmarks, security controls, and FAQ.",
+      "priority": "0.9",
+      "changefreq": "weekly"
+    },
+    {
+      "path": "/docs/api-reference/",
+      "title": "API Reference & SDK Documentation",
+      "summary": "REST API specification, authentication, rate limits, and webhook schemas.",
+      "priority": "0.8",
+      "changefreq": "monthly"
+    }
+  ],
+  "server_origin_ip": "198.51.100.10"
+}
